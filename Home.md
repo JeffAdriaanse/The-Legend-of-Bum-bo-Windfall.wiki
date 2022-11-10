@@ -1,1 +1,1 @@
-Welcome to the The-Legend-of-Bum-bo-Windfall wiki!
+Welcome to The Legend of Bum-bo: Windfall wiki!
