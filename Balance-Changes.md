@@ -98,6 +98,10 @@ Note that a small number of balance changes from past updates are not listed her
   - Damage changed: 2 → 1 * (spell damage stat)
 - Metronome
   - No longer refunds mana when the activated spell is canceled
+- Orange Belt
+  - Effect now stacks when activating the spell multiple times in one turn
+  - Damage to attacking enemy when getting hit increased: 1 → 2
+  - Base mana cost increased: 2 → 3
 - Pentagram
   - No longer grants puzzle damage when used
   - Base mana cost increased: 6 → 7
