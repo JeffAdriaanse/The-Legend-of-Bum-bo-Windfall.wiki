@@ -1,5 +1,7 @@
 This page lists all balance changes that are toggled by the 'Balance Changes' option in the 'Windfall Options' menu, as of the most recent mod update. This is also a good place to view the collective balance changes across all updates of the mod when comparing to the vanilla game.
 
+To view statistics and general information regarding collectibles and enemies from the vanilla game, I recommend visiting [The Legend of Bum-bo Wiki](https://thelegendofbumbo.fandom.com/wiki/The_Legend_of_Bum-bo_Wiki). Obviously, information on the wiki does not include changes made in this mod.
+
 Note that a small number of balance changes from past updates are not listed here and cannot be disabled in game. Also, quality of life changes and bug fixes cannot be disabled, even if they indirectly affect game balance.
 
 ## General
