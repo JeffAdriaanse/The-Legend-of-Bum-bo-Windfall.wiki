@@ -7,11 +7,11 @@ Note that a small number of balance changes from past updates are not listed her
 ## General
 ### Skull Game
 - Skull game coin rewards reworked
-  - Old reward: 4 coins (50% chance), 6 coins (50% chance)
-    - Average payout: 5 coins
-  - New reward: 25 coins (5% chance), 15 coins (15% chance), 10 coins (25% chance), 3 coins (55% chance)
+  - Old reward: 25 coins (5% chance), 15 coins (15% chance), 10 coins (25% chance), 3 coins (55% chance)
     - Between -2 and 2 coins are applied afterwards
     - Average payout: 7.65 coins
+  - New reward: 8 coins (33.333…% chance), 9 coins (33.333…% chance), 10 coins (33.333…% chance)
+    - Average payout: 9 coins
 
 ## Characters
 - Bum-bo the Dead
