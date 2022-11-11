@@ -5,6 +5,9 @@ To view statistics and general information regarding collectibles and enemies fr
 Note that a small number of balance changes from past updates are not listed here and cannot be disabled in game. Also, quality of life changes and bug fixes cannot be disabled, even if they indirectly affect game balance.
 
 ## General
+- Damage taken in the current room is now preserved when reloading a save
+  - Progress in the room will not be preserved, only damage taken
+
 ### Skull Game
 - Skull game coin rewards reworked
   - Old reward: 4 coins (50% chance), 6 coins (50% chance)
