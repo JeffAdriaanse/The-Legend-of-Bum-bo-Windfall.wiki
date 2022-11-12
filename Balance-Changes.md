@@ -126,53 +126,72 @@ Note that a small number of balance changes from past updates are not listed her
 ### Chance Based Trinkets
 - Chance based trinkets are now affected by Bum-bo's luck stat
   - Specifically, the trigger chances are multiplied by a new luck multiplier, which increases by 10% for each level of luck the player has
+- Most chance based trinkets can now stack their effect past 100%, in which case the effect has a chance to be multiplied
 
 ### Trinkets
 - AAA Battery
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of movement points gained
 - AA Battery
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of movement points gained
 - Bag-O-Sucking
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of mana gained
 - Bloody Battery
   - Activation chance changed: 25% → 15%
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of movement points gained
 - Curved Horn
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of spell damage gained
 - Death
   - Damage to bosses reduced: Fatal damage → 3
 - Dracula Teeth
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of healing gained
 - Magnet
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the number of coins gained
 - Mom's Photo
   - Activation chance is now affected by Bum-bo's luck stat
 - Mysterious Bag
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of damage inflicted
 - Nine Volt
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of charge gained
 - Pink Eye
   - Activation chance is now affected by Bum-bo's luck stat
 - Pinky
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of wild tiles placed
 - Rat Heart
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of soul hearts gained
 - Rat Tail
   - Activation chance is now affected by Bum-bo's luck stat
 - Santa Sangre
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of soul hearts gained
 - Sharp Nail
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of damage inflicted
 - Soul Bag
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of movement points gained
 - Stray Barb
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of damage inflicted
 - Super Ball
   - Activation chance is now affected by Bum-bo's luck stat
 - Swallowed Penny
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the number of coins gained
 - Tweezers
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of mana gained
 - Wet Diaper
   - Activation chance changed: 25% → 20%
   - Activation chance is now affected by Bum-bo's luck stat
+  - Activation chance can now stack past 100%, potentially increasing the amount of movement points gained
