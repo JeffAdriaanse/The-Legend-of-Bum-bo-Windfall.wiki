@@ -58,6 +58,16 @@ Note that a small number of balance changes from past updates are not listed her
 - Champion spawn chance is now more balanced across chapters
 
 ## Collectibles
+- Spells are more likely to cost fewer different colors of mana
+- Mana cost reduction has been reworked
+  - Spell mana costs are reduced by a percentage of their total mana cost instead of a flat decrease
+    - Mana Needle mana cost reduction changed: 1 mana → 25% of total mana cost
+    - The maximum mana cost reduction that can be applied to a spell now depends on the spell's base mana cost
+      - Specifically, the spell's total mana cost cannot be reduced below 50% of its base mana cost, and also not below two mana total
+        - For example, the mana cost of Wooden Spoon (which has a base mana cost of sixteen) cannot be reduced below eight
+  - Permanent and temporary mana cost reduction is preserved when rerolling a spell's mana cost
+
+
 ### Spells
 - 20/20
   - Base mana cost increased: 4 → 5
@@ -70,6 +80,8 @@ Note that a small number of balance changes from past updates are not listed her
   - Base mana cost reduced: 6 → 5
 - Brimstone
   - Damage changed: 3 → 1 * (spell damage stat)
+- Brown Tick
+  - Can now upgrade spells that have a recharge time of one
 - Converter
   - Special mana cost generation is now preserved when rerolling the spell's mana cost
   - Mana gain on use increased: 1 → 2
@@ -112,6 +124,8 @@ Note that a small number of balance changes from past updates are not listed her
 - Pliers
   - Damage changed: 1 → 1 * (spell damage stat)
   - Base mana cost increased: 4 → 5
+- Rainbow Tick
+  - Mana cost reduction changed: 1 mana → 15% of total mana cost
 - Rock Friends
   - Number of rocks dropped on enemies changed: 3 → 1 * (spell damage stat)
   - Description changed: "Hits 3 Random Enemies" → "Hits Random Enemies = to Spell Damage"
