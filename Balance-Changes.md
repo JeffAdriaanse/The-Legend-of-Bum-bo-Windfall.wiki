@@ -2,7 +2,7 @@ This page lists all balance changes that are toggled by the 'Balance Changes' op
 
 To view statistics and general information regarding collectibles and enemies from the vanilla game, I recommend visiting [The Legend of Bum-bo Wiki](https://thelegendofbumbo.fandom.com/wiki/The_Legend_of_Bum-bo_Wiki). Obviously, information on the wiki does not include changes made in this mod.
 
-Note that a small number of balance changes from past updates are not listed here and cannot be disabled in game. Also, quality of life changes and bug fixes cannot be disabled, even if they indirectly affect game balance.
+Quality of life changes and bug fixes cannot be disabled, even if they indirectly affect game balance.
 
 ## General
 - Damage taken in the current room is now preserved when reloading a save
