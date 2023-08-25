@@ -76,7 +76,6 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Effect now lasts for the full room instead of only affecting the next enemy phase
   - Effect now stacks when activating the spell multiple times
   - Effect cannot stack above 3 + (spell damage) damage
-  - Description changed: "Melee Attackers Take Damage" → "Damage Attackers In Room"
 - Blender Blade
   - Base mana cost reduced: 6 → 5
 - Brimstone
@@ -88,8 +87,6 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Damage changed: 1 → (spell damage)
 - Euthanasia
   - Damage to attacking enemy reduced: 6 → 5
-  - Description changed: "Hurts an Enemy that Hits You" → "Hurts an Attacking Enemy"
-  - Notification on use changed: "Hurt Next Enemy!" → "Hurt Next Attacking Enemy!"
 - Exorcism Kit
   - Enemy healing reduced: 2 → 1
 - Golden Tick
@@ -122,7 +119,6 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - No longer refunds mana when the activated spell is canceled
 - Missing Piece
   - Base mana cost reduced: 10 → 8
-  - Added notification on use: "Hit Harder In Room!"
 - Orange Belt
   - Effect now stacks when activating the spell multiple times in one turn
   - Effect now cannot stack above 3 + (spell damage) damage
@@ -137,23 +133,18 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Base mana cost increased: 4 → 5
 - Rock Friends
   - Number of rocks dropped on enemies changed: 3 → 1 + (spell damage)
-  - Description changed: "Hits 3 Random Enemies" → "Hits Random Enemies = to Spell Damage"
   - Base mana cost reduced: 6 → 5
 - Roid Rage
   - Effect no longer expires at the start of each turn
 - Sleight of Hand
   - Mana cost reduction changed: 1 mana → 25% of total mana cost
-- Smoke Machine
-  - Notification on use changed: "Super Likely To Dodge Next Hurt!" → "Super Likely to Dodge Next Wave!"
 - Stray Barb
   - Damage type changed: puzzle damage → spell damage
   - Effect now always triggers against attacking enemies; previously, the effect only triggered if the enemy hit Bum-bo
-  - Description changed: "Enemies May Take Damage" → "Attackers May Take Damage"
 - The Virus
   - Base mana cost increased: 2 → 3
   - Effect now always triggers against attacking enemies; previously, the effect only triggered if the enemy hit Bum-bo
   - Effect now expires at the start of each turn
-  - Description changed: "Poisons Enemy that Hits You" → "Poisons Attacking Enemies"
 - Time Walker
   - Base mana cost reduced: 20 → 16
 - Wooden Spoon
@@ -162,8 +153,6 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Maximum enemy damage threshold reduced: 1 heart → ½ heart
 - Yellow Belt
   - Effect now cannot be stacked beyond 75% dodge chance
-  - Description changed: "+5% to Dodge Next Attacks" → "+5% to Dodge Attacks"
-  - Notification on use changed: "Bum-bo Try To Dodge Next Attack!" → "Bum-bo Try to Dodge Attacks!"
 
 ### Chance Based Trinkets
 - Chance based trinkets are now affected by Bum-bo's luck stat
@@ -194,8 +183,6 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
 - Dracula Teeth
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of healing gained
-- Experimental
-  - Notification on spell damage up changed: "Gained Item Damage!" → "Gained Spell Damage!"
 - Magnet
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the number of coins gained
