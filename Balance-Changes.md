@@ -4,10 +4,6 @@ To view statistics and general information regarding collectibles and enemies fr
 
 Quality of life changes and bug fixes cannot be disabled, even if they indirectly affect game balance.
 
-## General
-- Damage taken in the current room is now preserved when reloading a save
-  - Progress in the room will not be preserved, only damage taken
-
 ### Skull Game
 - Skull game coin rewards reworked
   - Old reward: 4 coins (50% chance), 6 coins (50% chance)
@@ -17,7 +13,6 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
 
 ## Characters
 - Bum-bo the Dead
-  - Attack Fly starting spell mana cost increased: 4 → 5
   - Attack Fly no longer rerolls its mana cost in a special way when in the first spell slot
 - Bum-bo the Lost
   - Heart tiles no longer naturally appear on the puzzle board
@@ -37,7 +32,7 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
     - Swallowed Penny
     - Turtle Shell
 - Bum-bo the Weird
-  - Magic Marker starting spell mana cost increased: 4 → 6
+  - Magic Marker starting spell mana cost increased: 4 → 5
 
 ## Enemies
 - Tainted Peeper
@@ -51,11 +46,6 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Damage is now reduced by 75% (rounded down) instead of being entirely nullified
     - For example, attacking an enemy that has puzzle damage resistance for four puzzle damage will result in the enemy taking one damage. (Attacking for three damage or less will result in no damage taken)
 
-### Champions
-- Each enemy now has a chance to spawn as a champion; consequently, it is now possible to encounter more than one champion in a single room
-- Champions are now more likely to spawn once the player has unlocked 'Everything Is Terrible!'
-- Champion spawn chance is now more balanced across chapters
-
 ## Collectibles
 - Spells are more likely to cost fewer different colors of mana
 - Mana cost reduction has been reworked
@@ -67,11 +57,10 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Permanent and temporary mana cost reduction is preserved when rerolling a spell's mana cost
 
 ### Spells
-- 20/20
-  - Base mana cost increased: 4 → 5
 - Attack Fly
   - Damage of initial attack changed: 1 → (spell damage)
   - Damage over time is unchanged
+  - Base mana cost reduced: 6 → 5
 - Barbed Wire
   - Effect now lasts for the full room instead of only affecting the next enemy phase
   - Effect now stacks when activating the spell multiple times
