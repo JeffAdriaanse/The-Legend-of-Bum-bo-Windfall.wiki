@@ -1,8 +1,8 @@
-This page lists all balance changes that are toggled by the 'Balance Changes' option in the 'Windfall Options' menu, as of the most recent mod update. This is also a good place to view the collective balance changes across all updates of the mod when comparing to the vanilla game.
+This page lists all balance changes made by Windfall as of update 1.4.0.
 
-To view statistics and general information regarding collectibles and enemies from the vanilla game, I recommend visiting [The Legend of Bum-bo Wiki](https://thelegendofbumbo.fandom.com/wiki/The_Legend_of_Bum-bo_Wiki). Obviously, information on the wiki does not include changes made in this mod.
+This is a good place to view how balance has changed compared to the vanilla game.
 
-Quality of life changes and bug fixes cannot be disabled, even if they indirectly affect game balance.
+To view statistics and general information regarding collectibles and enemies from the vanilla game, I recommend visiting [The Legend of Bum-bo Wiki](https://thelegendofbumbo.fandom.com/wiki/The_Legend_of_Bum-bo_Wiki).
 
 ### Skull Game
 - Skull game coin rewards reworked
@@ -31,32 +31,30 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
     - Stem Cell
     - Swallowed Penny
     - Turtle Shell
-- Bum-bo the Weird
-  - Magic Marker starting spell mana cost increased: 4 → 5
 
 ## Enemies
 - Tainted Peeper
   - Movement reduced: 2 → 1
 - Mega Poofer
   - On death explosion range reduced 
-  - The explosion can no longer damage the player from the back two rows
+  - The explosion can no longer damage Bum-bo from the back two rows
 
 ### Damage Resistance
 - Enemy spell/puzzle damage resistance is now weaker
-  - Damage is now reduced by 75% (rounded down) instead of being entirely nullified
-    - For example, attacking an enemy that has puzzle damage resistance for four puzzle damage will result in the enemy taking one damage. (Attacking for three damage or less will result in no damage taken)
+  - Damage is now reduced to 1 instead of 0
 
 ## Collectibles
 - Spells are more likely to cost fewer different colors of mana
 - Mana cost reduction has been reworked
-  - Spell mana costs are reduced by a percentage of their total mana cost instead of a flat decrease
+  - Mana costs are reduced by a percentage of their total mana cost instead of a flat decrease, always rounding in favor of a lower mana cost
     - Mana Needle mana cost reduction changed: 1 mana → 25% of total mana cost
-    - The maximum mana cost reduction that can be applied to a spell now depends on the spell's base mana cost
-      - Specifically, the spell's total mana cost cannot be reduced below 50% of its base mana cost, and also not below two mana total
-        - For example, the mana cost of Wooden Spoon (which has a base mana cost of sixteen) cannot be reduced below eight
+    - Spell minimum mana costs are now based on the total mana cost across all 5 colors instead of applying to each color individually
+      - Unless otherwise specified, all spells now have a minimum mana cost equal to half their base mana cost
   - Permanent and temporary mana cost reduction is preserved when rerolling a spell's mana cost
 
 ### Spells
+- Addy
+  - Base mana cost increased: 2 → 3
 - Attack Fly
   - Damage of initial attack changed: 1 → (spell damage)
   - Damage over time is unchanged
@@ -67,13 +65,29 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Effect cannot stack above 3 + (spell damage) damage
 - Blender Blade
   - Base mana cost reduced: 6 → 5
+- Box!
+  - Minimum mana cost increased: 2 → 3
 - Brimstone
   - Damage changed: 3 → (spell damage)
+- Buzz Down
+  - Base mana cost increased: 1 → 2
+  - Minimum mana cost reduced: 2 → 1
+- Buzz Right
+  - Base mana cost increased: 1 → 2
+  - Minimum mana cost reduced: 2 → 1
+- Buzz Up
+  - Base mana cost increased: 1 → 2
+  - Minimum mana cost reduced: 2 → 1
 - Converter
   - Special mana cost generation is now preserved when rerolling the spell's mana cost
   - Mana gain on use increased: 1 → 2
+- Dark Lotus
+  - Mana gain increased: 3 → 6
+  - No longer attempts to give mana evenly across all five colors
+  - Now avoids giving Bum-bo mana in colors he already has 9 of
 - Dog Tooth
   - Damage changed: 1 → (spell damage)
+  - Base mana cost reduced: 10 → 8
 - Euthanasia
   - Damage to attacking enemy reduced: 6 → 5
 - Exorcism Kit
@@ -97,13 +111,14 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Recharge time increased: 0 → 1
   - Coin gain on getting hit increased: 1 → 4
 - Magic Marker
-  - Base mana cost increased: 4 → 6
-  - Mana cost now cannot be reduced below 5 total mana
+  - Minimum mana cost increased: 2 → 4
 - Mama Foot
   - Will not damage the player if they are at half a heart
   - Base mana cost reduced: 16 → 13
 - Mama Shoe
   - Damage changed: 2 → (spell damage)
+- Melatonin
+  - Base mana cost reduced: 10 → 6
 - Metronome
   - No longer refunds mana when the activated spell is canceled
 - Missing Piece
@@ -115,6 +130,8 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Effect now always triggers against attacking enemies; previously, the effect only triggered if the enemy hit Bum-bo
 - Pause
   - Effect no longer stacks when activating the spell multiple times in one turn
+- Peace
+  - Base mana cost reduced: 4 → 3
 - Pentagram
   - No longer grants puzzle damage when used
 - Pliers
@@ -127,6 +144,8 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Effect no longer expires at the start of each turn
 - Sleight of Hand
   - Mana cost reduction changed: 1 mana → 25% of total mana cost
+- Snot Rocket
+  - Base mana cost reduced: 10 → 8
 - Stray Barb
   - Damage type changed: puzzle damage → spell damage
   - Effect now always triggers against attacking enemies; previously, the effect only triggered if the enemy hit Bum-bo
@@ -135,9 +154,9 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Effect now always triggers against attacking enemies; previously, the effect only triggered if the enemy hit Bum-bo
   - Effect now expires at the start of each turn
 - Time Walker
-  - Base mana cost reduced: 20 → 16
+  - Base mana cost reduced: 20 → 14
 - Wooden Spoon
-  - Base mana cost reduced: 16 → 13
+  - Base mana cost reduced: 16 → 12
 - White Belt
   - Maximum enemy damage threshold reduced: 1 heart → ½ heart
 - Yellow Belt
@@ -162,16 +181,24 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Activation chance changed: 25% → 15%
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of movement points gained
+- Boom
+  - Number of uses increased: 1 → 2
+  - Damage reduced: 6 → 2
+  - Tooltip description changed: "Deals 6 damage to all enemies" → "Deals 2 damage to all enemies"
 - Brown Tick
   - Can now upgrade spells that have a recharge time of one
+- Chicken Bone
+  - Mana gain per turn increased: 1 → 2
 - Curved Horn
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of spell damage gained
 - Death
-  - Damage to bosses reduced: Fatal damage → 3
+  - Damage reduced: ∞ → 5
 - Dracula Teeth
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of healing gained
+- False Teeth
+  - Mana gain per turn increased: 1 → 2
 - Magnet
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the number of coins gained
@@ -181,6 +208,7 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of damage inflicted
 - Nine Volt
+  - Chance to charge spell reduced: 25% → 20%
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of charge gained
 - Pink Eye
@@ -198,6 +226,8 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
 - Santa Sangre
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of soul hearts gained
+- Silver Skull
+  - Mana gain on kill increased: 1 → 2
 - Sharp Nail
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of damage inflicted
@@ -212,9 +242,15 @@ Quality of life changes and bug fixes cannot be disabled, even if they indirectl
 - Swallowed Penny
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the number of coins gained
+- Toilet Seat
+  - Mana gain per turn increased: 1 → 2
+- Turdy
+  - Mana gain per turn increased: 1 → 2
 - Tweezers
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the amount of mana gained
+- Used Tissue
+  - Mana gain per turn increased: 1 → 2
 - Wet Diaper
   - Activation chance changed: 25% → 20%
   - Activation chance is now affected by Bum-bo's luck stat
