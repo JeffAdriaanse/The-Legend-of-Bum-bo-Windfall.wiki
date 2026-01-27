@@ -1,4 +1,4 @@
-This page lists all balance changes made by Windfall as of update 1.4.0.
+This page lists all balance changes made by Windfall as of update 1.5.0.
 
 This is a good place to view how balance has changed compared to the vanilla game.
 
@@ -199,6 +199,10 @@ To view statistics and general information regarding collectibles and enemies fr
   - Activation chance can now stack past 100%, potentially increasing the amount of healing gained
 - False Teeth
   - Mana gain per turn increased: 1 → 2
+- Feather
+  - Effect no longer triggers when Bum-bo takes damage
+  - Effect no longer requires Bumb-bo to be at exactly half a red heart
+    - Instead, the effect requires Bum-bo to have no more that 2 hearts overall, not counting empty red hearts
 - Magnet
   - Activation chance is now affected by Bum-bo's luck stat
   - Activation chance can now stack past 100%, potentially increasing the number of coins gained
